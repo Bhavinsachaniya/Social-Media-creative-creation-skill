@@ -1,6 +1,6 @@
 # Requirements Matrix
 
-Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent.
+Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent; S05 = Strict Reference Fidelity and Humanized Creative Production.
 
 | ID | Source | Requirement | Destination |
 |---|---|---|---|
@@ -15,7 +15,7 @@ Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Univer
 | CT-003 | S02 | Preserve evidence, source registry, claim classifications, assumptions, unknowns, conflicts, and source precedence | Source instructions S02; `references/input-and-research.md` |
 | CT-004 | S02 | Generate master Markdown and JSON context, relevant modular contexts, downstream agent contexts, and compact context | Source instructions S02; `references/output-contract.md` |
 | CT-005 | S02 | Validate factual accuracy, structure, schema, identifiers, evidence links, consistency, and score without inflating results | Source instructions S02; `references/quality-gates.md` |
-| CR-001 | S03 | Require Drive root and at least one product information source for the Drive creative-production workflow | Source instructions S03; `SKILL.md`; `docs/conflict-report.md` |
+| CR-001 | S03/S05 | Use supplied Drive folders or equivalent direct uploads, URLs, raw product descriptions, existing context, and brand guidelines. Do not require a complete Drive hierarchy when equivalent inputs are available | Source instructions S03/S05; `SKILL.md`; `docs/conflict-report.md` |
 | CR-002 | S03 | Read complete prompt documents, inspect supplied folders/assets, and preserve originals | Source instructions S03; `references/creative-workflow.md` |
 | CR-003 | S03 | Generate product context and brand prompt before reference-specific creative; create a unique compiled prompt per reference | Source instructions S03; `references/creative-workflow.md`; `references/prompt-construction.md` |
 | CR-004 | S03 | Generate marketing copy from supported product context and protect against unsupported claims | Source instructions S03; `references/creative-workflow.md` |
@@ -24,3 +24,9 @@ Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Univer
 | IM-002 | S04 | Analyze each reference; enforce layout and brand locks; select appropriate generation mode | Source instructions S04; `references/brand-and-asset-guardrails.md` |
 | IM-003 | S04 | Preserve logos and products, use deterministic compositing for exact placement, and report absent assets | Source instructions S04; `references/brand-and-asset-guardrails.md` |
 | IM-004 | S04 | Apply technical dimensions, eight quality gates, correction loop, scoring, naming, and manifest requirements | Source instructions S04; `references/quality-gates.md`; `references/output-contract.md` |
+| RF-001 | S05 | Produce exactly one independent final image for each eligible reference; preserve one-to-one mapping; never use collage/contact sheet as final | Source instructions S05; `SKILL.md`; `references/creative-workflow.md`; `references/output-contract.md` |
+| RF-002 | S05 | Inspect every actual reference, record structured measurements and visual attributes, and label estimates without fabrication | Source instructions S05; `references/creative-workflow.md`; `references/brand-and-asset-guardrails.md` |
+| RF-003 | S05 | Preserve reference category and visual treatment; map reference color roles to the brand palette while retaining balance | Source instructions S05; `references/brand-and-asset-guardrails.md` |
+| RF-004 | S05 | Use humanized art direction and avoid generic effects, invented interfaces, random elements, repetitive layouts, and unsupported copy | Source instructions S05; `references/brand-and-asset-guardrails.md`; `references/quality-gates.md` |
+| RF-005 | S05 | Verify reference conditioning, independent output, aspect ratio, asset compositing, file access, and inspection capabilities before production | Source instructions S05; `references/creative-workflow.md`; `references/quality-gates.md` |
+| RF-006 | S05 | Apply per-image acceptance tolerances and 100-point score; mandatory failures override score; report actual quantities and resume incomplete batches | Source instructions S05; `references/quality-gates.md`; `references/output-contract.md` |

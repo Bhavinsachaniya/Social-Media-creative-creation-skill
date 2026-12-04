@@ -1,6 +1,6 @@
 # Execution Map
 
-This map routes work through the verbatim source instructions. Read each applicable source file completely. Do not treat this summary as a replacement for a source file.
+This map routes work through the verbatim source instructions. Read each applicable source file completely. Do not treat this summary as a replacement for a source file. S05 adds strict one-reference-to-one-image production requirements and accepts equivalent direct inputs without requiring the full Drive hierarchy.
 
 ## Task routing
 
@@ -9,21 +9,24 @@ This map routes work through the verbatim source instructions. Read each applica
 | Product research or reusable product context | S02 → requested context outputs → S02 validation |
 | Brand strategy, brand prompt, or identity system | S02 when product evidence is needed → website visual extraction when a URL is supplied → S01 → brand prompt QA |
 | Brand prompt with supplied complete factual context | S01 → brand prompt QA; use S02 only if more research/context was requested or required |
-| Social post concepts, copy, or prompts without Drive asset production | S02 if research is needed → S01 for identity → S03's applicable copy and prompt rules; if the user wants the required Drive workflow, validate Drive dependencies first |
-| Google Drive social creative batch | S02 → S01 → S03 → S04 for reference-based images → output/upload verification |
-| Image generation from references and original product/logo assets | S02 → S01 → S03 → S04; one final output and manifest entry per eligible reference |
+| Social post concepts, copy, or prompts without image generation | S02 if research is needed → S01 for identity → S03/S05 copy and reference-specific creative rules |
+| Reference-led social creative from Drive or equivalent direct inputs | S02 → S01 → inspect each reference → S03/S04/S05 → per-reference image generation/compositing → quality reports and manifest |
+| Image generation from references and original product/logo assets | S02 → S01 → S03/S04/S05; one independent final image, analysis, prompt, and manifest entry per eligible reference |
 | Existing context or brand update | Read existing context and instructions → S02/S01 as applicable → preserve version history and record changes |
 
 ## Dependency gates
 
 1. **Product facts:** Do not generate factual claims until the source is inspected. If none is available, mark facts unknown and restrict work to generic structure or proposed creative direction.
 2. **Brand identity:** Use an approved brand prompt when supplied. Otherwise generate one from S01 and label it draft until the user or workflow approves it.
-3. **Drive creative production:** Before S03/S04 asset processing, confirm the Google Drive root, required folders/templates, and at least one product information source. Report missing items and stop only dependent image operations.
-4. **Reference image:** S04 reference-controlled output requires an accessible reference. Do not fabricate a reference layout.
-5. **Product/logo:** Use originals when required. If absent, do not invent them. Use an allowed non-product direction only if the user's requested output remains satisfied.
-6. **Generation and upload:** Use only available authorized tools. Verify output files and uploads. Otherwise report the prompt or local file result without claiming remote completion.
+3. **Input path:** Use the supplied Drive workspace when available. Otherwise accept directly supplied reference images, image URLs, logos, product images, and context. Do not require a full Drive hierarchy when equivalent inputs are available.
+4. **Reference image:** S04/S05 reference-controlled output requires an accessible actual reference. Inspect it; do not infer its layout from the filename. Attach the actual reference to generation. If the tool cannot take that image as input, do not claim strict reference fidelity or continue the batch with that unsuitable tool.
+5. **Per-reference output:** Produce one independent final image for every eligible reference. Do not use a collage, contact sheet, or mood board as the final output. Do not reuse one design template across different references.
+6. **Product/logo:** Use exact originals when the creative requires them. If absent, do not invent them. Block only references that depend on the missing mandatory asset; use another S05-supported mode for other references where it satisfies the brief.
+7. **Generation and upload:** Use only available authorized tools. Verify individual output files and uploads. Otherwise report the prompt or local file result without claiming remote completion.
 
 For a supplied brand website, website visual extraction is a required dependency of the brand prompt. If the site is inaccessible, record the failed URL and pages, use any supplied brand guidelines or assets as available evidence, and label every inferred fallback. Do not describe a proposed palette, font, or style as extracted from the site.
+
+For every S05 creative, save reference analysis, compiled prompt, final image, quality report, and manifest status separately. Preserve completed outputs when a batch stops. Resume from the first incomplete reference and do not regenerate approved outputs without cause.
 
 ## Specialist roles
 

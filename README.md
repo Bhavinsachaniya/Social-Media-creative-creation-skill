@@ -10,7 +10,7 @@ Copy `skills/brand-creative-generator/` into the target agent's skills directory
 
 Use the skill when asked to research a product, define a brand identity, generate reusable brand prompts, create social media creative, or produce images from brand assets and references. The agent must read the complete source instruction files applicable to the task. `references/execution-map.md` defines the sequence.
 
-The four source instruction files in `skills/brand-creative-generator/references/source-instructions/` are preserved verbatim from the supplied files. They are authoritative task instructions. The orchestration and other references explain how to apply them together.
+The five source instruction files in `skills/brand-creative-generator/references/source-instructions/` are preserved verbatim from the supplied files. They are authoritative task instructions. The orchestration and other references explain how to apply them together.
 
 ## Folder structure
 
@@ -41,7 +41,8 @@ brand-creative-generator/
                 ├── 01-brand-prompt-generator-system.md
                 ├── 02-universal-product-context-generator.md
                 ├── 03-brand-creative-generation-agent.md
-                └── 04-brand-controlled-image-generation-agent.md
+                ├── 04-brand-controlled-image-generation-agent.md
+                └── 05-strict-reference-fidelity-humanized-production.md
 ```
 
 ## Tool limitations

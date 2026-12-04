@@ -31,6 +31,18 @@ Analyze each reference independently. Record:
 
 Treat pixel estimates as approximations. Do not infer hidden layer structure. Do not copy another brand's name, logo, unique trade dress, or protected artwork. Adapt only the visual properties the user requests.
 
+For strict fidelity, also record actual image dimensions/aspect ratio, element bounding boxes or relative positions, alignment axes, margins, spacing, color roles, saturation/contrast, gradient behavior, lighting, shadows, texture, perspective, finish, and visual density. Inspect the reference pixels, not only its filename. Label any estimated measurement and do not fabricate exact values.
+
+For reference-led creative, the reference is the primary authority for composition and visual treatment; the supplied brand identity controls brand representation and the product context controls marketing content. Do not replace the reference's visual category or properties with generic brand styling. Preserve the reference's flat/photographic/illustrative treatment, background type, typographic hierarchy, whitespace, color balance, and mood unless the user specifically authorizes a change.
+
+## Reference color mapping
+
+Extract the reference's background, dominant, secondary, accent, text, and supporting color roles. Map those roles to the supplied brand palette while preserving perceived brightness, saturation, contrast, and balance. Use tints, shades, desaturated tones, low opacity, neutrals, or soft gradients only as appropriate to the reference. Do not force the primary brand color into every background or use every brand color in every post. Record the exact colors used in each creative.
+
+## Humanized art direction
+
+Use intentional alignment, optical spacing, hierarchy, negative space, balance, contrast, focal point, realistic materials and lighting, appropriate shadows, deliberate cropping, and natural poses/anatomy. Add texture or grain only when supported by the reference. Preserve editorial imperfections when they serve the reference. Do not add visual complexity or effects just to appear premium or fill empty space. Do not add unrequested visual elements.
+
 ## Product integrity
 
 - Use original product images when the post requires a product depiction.
