@@ -1,0 +1,50 @@
+schema_version: "1.0.0"
+execution:
+  mode: autonomous
+  reference_mode: strict
+  process_individually: true
+  resume_enabled: true
+  concurrency: 1
+  overwrite_existing: false
+pilot:
+  enabled: true
+  representative_reference_count: 3
+  mandatory_gates_required: true
+generation:
+  output_count_per_reference: 1
+  require_actual_reference_attachment: true
+  allow_collage: false
+  allow_generic_template: false
+  preserve_reference_visual_treatment: true
+  preserve_reference_layout: true
+design:
+  visual_style: reference_controlled
+  human_art_direction: strict
+  color_mapping: perceptual_tonal_adaptation
+  preserve_relative_lightness: true
+  preserve_saturation_behavior: true
+  preserve_gradient_behavior: true
+  preserve_reference_typography_hierarchy: true
+assets:
+  original_logo_required_when_applicable: true
+  original_product_required_when_applicable: true
+  deterministic_compositing: true
+  invented_product_interfaces: false
+validation:
+  require_mandatory_gates: true
+  target_score: 95
+  maximum_position_deviation_percent: 3
+  maximum_relative_size_deviation_percent: 5
+  required_text_accuracy_percent: 100
+  maximum_corrective_generation_attempts: 3
+  reject_unverified_critical_requirements: true
+output:
+  format: PNG
+  dimensions: match_reference
+  aspect_ratio: match_reference
+  individual_files: true
+  save_reference_analysis: true
+  save_compiled_prompts: true
+  save_quality_reports: true
+  save_manifest: true
+  save_execution_logs: true

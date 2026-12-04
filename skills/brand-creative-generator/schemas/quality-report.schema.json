@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quality-report.schema.json",
+  "title": "Per-reference Quality Report",
+  "type": "object",
+  "required": ["reference_id", "output_path", "scores", "mandatory_gates", "approval_status", "reviewed_at"],
+  "properties": {
+    "reference_id": {"type": "string"},
+    "output_path": {"type": "string"},
+    "scores": {"type": "object", "required": ["reference_layout_fidelity", "reference_visual_treatment", "brand_color_adaptation", "professional_visual_quality", "typography_and_marketing_copy", "original_asset_integrity", "technical_output_quality", "total"], "additionalProperties": {"type": ["number", "string"]}},
+    "mandatory_gates": {"type": "array", "items": {"type": "object", "required": ["gate", "status", "evidence"], "properties": {"gate": {"type": "string"}, "status": {"enum": ["pass", "fail", "unverified", "not_applicable"]}, "evidence": {"type": "string"}}}},
+    "approval_status": {"enum": ["approved", "rejected", "review_required"]},
+    "reviewed_at": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": true
+}

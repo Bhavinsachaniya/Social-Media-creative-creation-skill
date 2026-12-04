@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0
+
+- Applied the master implementation and production-validation requirements.
+- Added executable reference inventory, input validation, analysis, perceptual color mapping, prompt compilation, provider capability checks, deterministic asset compositing, typography rendering, batch execution, output QA, and resume tools.
+- Added JSON schemas, runtime configuration, provider adapter contract, per-reference execution manifests, and a 17-test regression suite.
+- Made S05 authoritative for reference-led production and kept the production image provider boundary fail-closed.
+- Recorded validation results and the unavailable production-provider smoke test.
+
 ## 1.1.0
 
 - Added the strict reference-fidelity and humanized creative production instructions verbatim.

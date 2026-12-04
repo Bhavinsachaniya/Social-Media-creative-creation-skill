@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reference-analysis.schema.json",
+  "title": "Reference Analysis",
+  "type": "object",
+  "required": ["reference_id", "source", "image", "visual_category", "layout_type", "elements", "colors", "confidence", "review_status"],
+  "properties": {
+    "reference_id": {"type": "string", "minLength": 1},
+    "source": {"type": "object", "required": ["filename", "path", "sha256"]},
+    "image": {"type": "object", "required": ["width", "height", "aspect_ratio", "format", "mode"]},
+    "visual_category": {"type": ["string", "null"]},
+    "layout_type": {"type": ["string", "null"]},
+    "elements": {"type": "array", "items": {"type": "object", "required": ["semantic_id", "bbox_normalized", "measurement_status"], "properties": {"semantic_id": {"type": "string"}, "bbox_normalized": {"type": ["array", "null"], "items": {"type": "number"}, "minItems": 4, "maxItems": 4}, "measurement_status": {"enum": ["measured", "estimated", "unavailable"]}}, "additionalProperties": true}},
+    "colors": {"type": "array"},
+    "confidence": {"type": "object"},
+    "review_status": {"enum": ["machine_metadata_only", "human_review_required", "reviewed"]}
+  },
+  "additionalProperties": true
+}

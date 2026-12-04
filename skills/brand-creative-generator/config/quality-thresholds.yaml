@@ -1,0 +1,29 @@
+schema_version: "1.0.0"
+geometry:
+  width_mode: exact
+  height_mode: exact
+  aspect_ratio_mode: exact
+  max_major_position_deviation_percent: 3
+  max_major_relative_size_deviation_percent: 5
+text:
+  required_accuracy_percent: 100
+content:
+  maximum_unsupported_claims: 0
+  maximum_unauthorized_major_elements: 0
+color:
+  perceptual_space: OKLab
+  tolerance_profile_by_category:
+    solid_graphic: 0.04
+    illustration: 0.08
+    photography: null
+    note: "Photographic color tolerance requires calibrated per-image review; null means no universal threshold."
+scoring:
+  target_score: 95
+  categories:
+    reference_layout_fidelity: 25
+    reference_visual_treatment: 20
+    brand_color_adaptation: 15
+    professional_visual_quality: 15
+    typography_and_marketing_copy: 10
+    original_asset_integrity: 10
+    technical_output_quality: 5

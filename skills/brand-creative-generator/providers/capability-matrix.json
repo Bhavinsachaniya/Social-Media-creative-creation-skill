@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0.0",
+  "providers": [],
+  "status": "NO_PRODUCTION_PROVIDER_VERIFIED",
+  "note": "Add only reviewed provider adapters. A test fake is not a production provider."
+}

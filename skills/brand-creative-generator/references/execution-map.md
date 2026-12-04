@@ -2,6 +2,8 @@
 
 This map routes work through the verbatim source instructions. Read each applicable source file completely. Do not treat this summary as a replacement for a source file. S05 adds strict one-reference-to-one-image production requirements and accepts equivalent direct inputs without requiring the full Drive hierarchy.
 
+For reference-led work, S05 is the controlling source for input acquisition, image analysis, output cardinality, visual treatment, and acceptance scoring across S01-S04. S06 supplies the implementation controls, schemas, provider contract, persistent state, and validation workflow. Keep source-instruction files verbatim.
+
 ## Task routing
 
 | User request | Required sequence |

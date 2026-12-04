@@ -1,6 +1,6 @@
 # Requirements Matrix
 
-Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent; S05 = Strict Reference Fidelity and Humanized Creative Production.
+Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent; S05 = Strict Reference Fidelity and Humanized Creative Production; S06 = Master Skill Correction, Implementation and Production Validation Agent.
 
 | ID | Source | Requirement | Destination |
 |---|---|---|---|
@@ -30,3 +30,11 @@ Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Univer
 | RF-004 | S05 | Use humanized art direction and avoid generic effects, invented interfaces, random elements, repetitive layouts, and unsupported copy | Source instructions S05; `references/brand-and-asset-guardrails.md`; `references/quality-gates.md` |
 | RF-005 | S05 | Verify reference conditioning, independent output, aspect ratio, asset compositing, file access, and inspection capabilities before production | Source instructions S05; `references/creative-workflow.md`; `references/quality-gates.md` |
 | RF-006 | S05 | Apply per-image acceptance tolerances and 100-point score; mandatory failures override score; report actual quantities and resume incomplete batches | Source instructions S05; `references/quality-gates.md`; `references/output-contract.md` |
+| IMPL-001 | S06 | S05 is authoritative for reference-led production over S01-S04; keep product facts, brand identity, and reference treatment distinct | `SKILL.md`; `references/execution-map.md`; `docs/conflict-report.md` |
+| IMPL-002 | S06 | Provide runnable inventory, validation, analysis, color mapping, prompt compilation, provider capability, compositing, typography, output QA, and manifest scripts | `skills/brand-creative-generator/scripts/`; `schemas/`; `config/` |
+| IMPL-003 | S06 | Inventory all inputs with hashes, dimensions, transparency, duplicate signals, eligibility, and exclusion reasons; separate observed from unreviewed semantic analysis | `scripts/inventory_references.py`; `scripts/analyze_reference.py`; schemas |
+| IMPL-004 | S06 | Map colors in perceptual space and composite exact assets deterministically with hash and transform receipts | `scripts/map_brand_colors.py`; `scripts/composite_assets.py`; `scripts/render_typography.py` |
+| IMPL-005 | S06 | Fail closed without a verified provider and effective request receipt confirming one actual reference and one independent output | `providers/base_provider.py`; `scripts/check_capabilities.py`; `scripts/batch_runner.py` |
+| IMPL-006 | S06 | Track per-reference states, attempts, hashes, QA reports, and crash-safe checkpoints; refuse overwrites | `scripts/manage_manifest.py`; `scripts/resume_batch.py`; `scripts/batch_runner.py` |
+| IMPL-007 | S06 | Enforce mandatory gates, configured tolerances, and honest unverified visual scoring | `scripts/validate_output.py`; `config/quality-thresholds.yaml`; tests |
+| IMPL-008 | S06 | Document installation, commands, provider boundary, test results, and remaining production smoke test | `README.md`; `docs/implementation-validation-1.2.0.md`; `providers/README.md` |

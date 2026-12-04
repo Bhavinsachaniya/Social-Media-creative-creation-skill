@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "brand-system.schema.json",
+  "title": "Approved Brand System",
+  "type": "object",
+  "required": ["brand_name", "palette", "typography", "voice", "logo_rules", "evidence_status"],
+  "properties": {
+    "brand_name": {"type": "string", "minLength": 1},
+    "palette": {"type": "array", "items": {"type": "object", "required": ["role", "hex", "status"], "properties": {"role": {"type": "string"}, "hex": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}, "status": {"enum": ["approved", "observed", "proposed"]}}, "additionalProperties": true}},
+    "typography": {"type": "object"},
+    "voice": {"type": "object"},
+    "logo_rules": {"type": "array"},
+    "evidence_status": {"enum": ["verified", "partially_verified", "proposed"]}
+  },
+  "additionalProperties": true
+}

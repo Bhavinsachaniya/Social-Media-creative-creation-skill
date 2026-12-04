@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "product-context.schema.json",
+  "title": "Product Context",
+  "type": "object",
+  "required": ["schema_version", "metadata", "product", "business", "audience", "brand", "market", "assumptions", "unknowns", "conflicts", "sources", "claims", "agent_guardrails"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "metadata": {"type": "object"},
+    "product": {"type": "object"},
+    "business": {"type": "object"},
+    "audience": {"type": "object"},
+    "brand": {"type": "object"},
+    "market": {"type": "object"},
+    "assumptions": {"type": "array"},
+    "unknowns": {"type": "array"},
+    "conflicts": {"type": "array"},
+    "sources": {"type": "array"},
+    "claims": {"type": "array"},
+    "agent_guardrails": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

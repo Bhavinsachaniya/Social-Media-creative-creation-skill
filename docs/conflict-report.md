@@ -1,6 +1,6 @@
 # Conflict Report
 
-Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent; S05 = Strict Reference Fidelity and Humanized Creative Production.
+Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Universal Product Context Generator; S03 = Autonomous Brand Creative Generation Agent; S04 = Autonomous Brand-Controlled Image Generation Agent; S05 = Strict Reference Fidelity and Humanized Creative Production; S06 = Master Skill Correction, Implementation and Production Validation Agent.
 
 | Topic | Sources | Conflict or ambiguity | Resolution in this skill |
 |---|---|---|---|
@@ -14,5 +14,7 @@ Source identifiers: S01 = Autonomous Brand Prompt Generator System; S02 = Univer
 | Multi-agent roles | S01/S03 describe specialist agents and orchestration | The runtime may not support separate agents | When unavailable, perform the specialist responsibilities as sequential stages. Do not claim separate agents were used. |
 | Batch output cardinality | S03/S04 refer to batch production; S05 requires one independent image per eligible reference | A generator may return a collage, contact sheet, or fewer images than requested | Enforce one reference-to-one-output mapping. Never present a composite sheet as final. Report the actual completed quantity and preserve incomplete status. |
 | Humanized design versus generic effects | S01 permits varied visual directions; S05 prohibits generic visual effects unless the reference requires them | Default model styling may add visual clutter or change the reference category | Follow the actual reference. Use deliberate hierarchy, spacing, focal point, lighting, and purposeful decoration. Apply S05's negative constraints unless the reference explicitly supports those treatments. |
+| Runtime implementation authority | S06 defines implementation and production controls; S05 defines strict reference-led production behavior | Older general workflow instructions may imply looser production behavior | S05 governs reference-led input, analysis, output count, visual treatment, and scoring over S01-S04. S06 implements those requirements in scripts, schemas, configuration, manifests, and tests. Product facts, user instructions, security, and original asset integrity remain binding. |
+| Provider availability | S06 requires real provider integration, but no provider credentials or production adapter are supplied | A test double could be mistaken for a production image generator | Test doubles remain in the test suite. The shipped CLI fails closed. A deployment must register and capability-check a real provider adapter before reporting a successful production smoke test. |
 
 The full source texts remain unchanged in the skill's `references/source-instructions/` directory. This report explains orchestration and does not replace those instructions.

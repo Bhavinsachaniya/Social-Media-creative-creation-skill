@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "execution-manifest.schema.json",
+  "title": "Creative Run Execution Manifest",
+  "type": "object",
+  "required": ["schema_version", "run_id", "created_at", "configuration_hash", "references"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "run_id": {"type": "string"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "configuration_hash": {"type": "string"},
+    "brand_system_hash": {"type": ["string", "null"]},
+    "product_context_hash": {"type": ["string", "null"]},
+    "references": {"type": "object", "additionalProperties": {"type": "object", "required": ["reference_id", "state", "attempt_count", "source_hash", "history"], "properties": {"reference_id": {"type": "string"}, "state": {"enum": ["DISCOVERED", "VALIDATED", "ANALYZED", "PROMPT_COMPILED", "READY", "GENERATING", "GENERATED", "COMPOSITING", "VALIDATING", "CORRECTION_REQUIRED", "APPROVED", "SAVED", "UPLOAD_PENDING", "UPLOADED", "BLOCKED", "FAILED", "EXCLUDED"]}, "attempt_count": {"type": "integer", "minimum": 0}, "source_hash": {"type": "string"}, "output_hash": {"type": ["string", "null"]}, "output_path": {"type": ["string", "null"]}, "quality_report_path": {"type": ["string", "null"]}, "history": {"type": "array"}}, "additionalProperties": true}}
+  },
+  "additionalProperties": true
+}

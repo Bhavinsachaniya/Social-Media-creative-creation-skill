@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "reference-inventory.schema.json",
+  "title": "Reference Inventory",
+  "type": "object",
+  "required": ["schema_version", "references", "counts"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "references": {"type": "array", "items": {"type": "object", "required": ["reference_id", "path", "sha256", "eligibility_status"], "properties": {"reference_id": {"type": "string"}, "path": {"type": "string"}, "sha256": {"type": "string"}, "eligibility_status": {"enum": ["eligible", "review_required", "excluded"]}}, "additionalProperties": true}},
+    "counts": {"type": "object", "required": ["supplied", "eligible", "review_required", "excluded"]}
+  },
+  "additionalProperties": true
+}
